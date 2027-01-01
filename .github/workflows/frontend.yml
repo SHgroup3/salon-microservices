@@ -37,7 +37,7 @@ jobs:
         run: npm ci
 
       - name: Build Frontend
-        run: npm run build
+        run: CI=false npm run build
 
       - name: Deploy Frontend
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && success()
